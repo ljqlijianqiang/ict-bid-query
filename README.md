@@ -4,7 +4,7 @@ Agent Skill for AI assistants (Kimi / Claude / Qwen Code / Codex 等)，基于 I
 
 An [Agent Skill](https://agentskills.io) (SKILL.md open standard) that searches nationwide tender and award notices — filter by region, industry, keyword, date and budget, and view structured details, full text, attachments and original sources.
 
-> 兼容 Agent Skills 开放标准，一次安装，多平台可用。
+> 兼容 Agent Skills 开放标准，一次安装，多平台可用。  
 > Compatible with the Agent Skills open standard — install once, use across platforms.
 
 ## 功能 / Features
@@ -27,14 +27,14 @@ A valid API Key and point balance are required. Create your key in the Workbench
 
 ## 计费 / Pricing
 
-| 接口 / API | 积分 / Points |
-| --- | --- |
-| `POST /openapi/ai/v1/bids/search` 标讯检索 | 1 |
-| `POST /openapi/ai/v1/bids/detail` 标讯详情 | 1 |
-| `POST /openapi/ai/v1/bids/content` 公告正文 | 2 |
-| `POST /openapi/ai/v1/bids/attachments` 公告附件 | 3 |
-| `POST /openapi/ai/v1/bids/source` 溯源链接 | 10 |
-| `GET /openapi/ai/v1/meta/*`、`GET /openapi/ai/v1/ping` | 免费 / Free |
+| 接口 / API                                              | 积分 / Points |
+| ----------------------------------------------------- | ----------- |
+| `POST /openapi/ai/v1/bids/search` 标讯检索                | 1           |
+| `POST /openapi/ai/v1/bids/detail` 标讯详情                | 1           |
+| `POST /openapi/ai/v1/bids/content` 公告正文               | 2           |
+| `POST /openapi/ai/v1/bids/attachments` 公告附件           | 3           |
+| `POST /openapi/ai/v1/bids/source` 溯源链接                | 10          |
+| `GET /openapi/ai/v1/meta/*`、`GET /openapi/ai/v1/ping` | 免费 / Free   |
 
 调用前预扣积分，失败自动全额退回；同一 `X-Request-Id` 10 分钟内重试回放首次结果不重复扣费。
 
@@ -44,14 +44,14 @@ Points are pre-deducted before each call and fully refunded on failure. Retries 
 
 ### Kimi
 
-**网页版 / App（粘贴 URL 安装）**：在 Kimi 对话或技能面板中，分享本仓库 URL（`https://github.com/<your-org>/ict-bid-query`），Kimi 会识别 SKILL.md 并完成安装；安装后在聊天框输入 `/` 选择技能即可调用。
+**网页版 / App（粘贴 URL 安装）**：在 Kimi 对话或技能面板中，分享本仓库 URL（`https://github.com/ljqlijianqiang/ict-bid-query`），Kimi 会识别 SKILL.md 并完成安装；安装后在聊天框输入 `/` 选择技能即可调用。
 
 **Kimi Work 桌面端（上传本地文件）**：下载本仓库 zip（Code → Download ZIP，或 `git clone` 后打包），在技能面板选择「上传本地技能文件」，上传 zip 或 SKILL.md。
 
 **Kimi Code CLI**：
 
 ```bash
-git clone https://github.com/<your-org>/ict-bid-query.git
+git clone https://github.com/ljqlijianqiang/ict-bid-query.git
 mkdir -p ~/.kimi-code/skills
 cp -r ict-bid-query ~/.kimi-code/skills/
 # 使用：/skill:ict-bid-query 陕西最近的服务器采购招标
@@ -64,7 +64,7 @@ cp -r ict-bid-query ~/.kimi-code/skills/
 **Claude Code / Claude Desktop**：
 
 ```bash
-git clone https://github.com/<your-org>/ict-bid-query.git
+git clone https://github.com/ljqlijianqiang/ict-bid-query.git
 mkdir -p ~/.claude/skills
 cp -r ict-bid-query ~/.claude/skills/
 ```
@@ -74,7 +74,7 @@ cp -r ict-bid-query ~/.claude/skills/
 ### Qwen Code（千问）
 
 ```bash
-git clone https://github.com/<your-org>/ict-bid-query.git
+git clone https://github.com/ljqlijianqiang/ict-bid-query.git
 mkdir -p ~/.qwen/skills
 cp -r ict-bid-query ~/.qwen/skills/
 ```
@@ -114,12 +114,12 @@ ict-bid-query/
 
 ## 常见错误 / Common Errors
 
-| 错误码 | 含义 / Meaning |
-| --- | --- |
+| 错误码                 | 含义 / Meaning                                       |
+| ------------------- | -------------------------------------------------- |
 | `40101/40102/40103` | Key 无效 / 停用 / 过期（Invalid / disabled / expired key） |
-| `40201` | 积分余额不足（Insufficient points） |
-| `40402/40403/40404` | 无正文 / 无附件 / 无原文链接 |
-| `42901-42904` | QPS / 日配额 / 并发超限 / 溯源月度 30 次用完 |
+| `40201`             | 积分余额不足（Insufficient points）                        |
+| `40402/40403/40404` | 无正文 / 无附件 / 无原文链接                                  |
+| `42901-42904`       | QPS / 日配额 / 并发超限 / 溯源月度 30 次用完                     |
 
 完整错误处理见 [references/error-codes.md](references/error-codes.md)。
 
@@ -129,6 +129,7 @@ ict-bid-query/
 
 ## 许可 / License
 
-技能文档部分以 Apache 2.0 发布；标讯数据版权归 ICT 标局所有，使用受服务条款约束。
+技能文档部分以 Apache 2.0 发布；标讯数据版权归 ICT 标局所有，使用受服务条款约束。  
 Skill documents are released under Apache 2.0; tender data is provided by ICT标局 (ulilink.com) and subject to the Terms of Service.
+
 # ict-bid-query
