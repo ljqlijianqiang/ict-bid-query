@@ -131,3 +131,4 @@ ict-bid-query/
 
 技能文档部分以 Apache 2.0 发布；标讯数据版权归 ICT 标局所有，使用受服务条款约束。
 Skill documents are released under Apache 2.0; tender data is provided by ICT标局 (ulilink.com) and subject to the Terms of Service.
+# ict-bid-query
